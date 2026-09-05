@@ -1,3 +1,6 @@
+以下为fork自他人的仓库
+
+
 # 皇室战争非嵌入式AI
 
 中文 | [English](README_en.md)
